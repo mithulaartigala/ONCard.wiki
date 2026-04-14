@@ -5,3 +5,5 @@
 
 <p align="center"><i>This Wiki will have detailed data about the app. Browse within the pages to know more.</i></p>
 
+
+You may refer to:
