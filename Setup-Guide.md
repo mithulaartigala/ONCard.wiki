@@ -18,6 +18,7 @@ _Guide on installing ONCard:_
 ---
 ### Setup Your Account
 _Guide on setting up your first local account:_
+- After opening the app for the first time, please do the following.
 - Enter your: Name, Profile Name, Age, Grade, Hobbies, Gender.
 > If you are not "Male" or "Female", please enter your gender in the correct format into the custom gender box:
 
