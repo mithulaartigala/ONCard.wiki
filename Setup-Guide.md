@@ -10,7 +10,7 @@
 _Guide on installing ONCard:_
 1. Download the latest [ONCard](https://github.com/MightyXdash/ONCard/releases) release.
 2. Locate it in your local storage, and install the app.
-> **Note:** The app does not currently have a license file.
+> **Note:** The app does not currently have a code license file.
 >
 > If Windows Defender shows a warning during installation, you may need to allow the app manually.
 
