@@ -1,17 +1,17 @@
 ### Learn How To Configure Accounts On ONCard
 
 **You may refer to:**
-- [New Account (First)](#new-account-(first))
-- [More accounts](#new-account-newer)
+- [New Account (First)](#new-account)
+- [More accounts](#more-accounts)
 - [Moving Devices](#moving-devices)
 
-### New Account(First)
+### New Account
 _How can I setup my first account?_
 
 - Please refer to the [Setup Guide](Setup-Guide#setup-your-account)
 - Follow the given instructions.
 ---
-### New Account(newer)
+### More Accounts
 _How can I setup more accounts on top of my existing accounts?_
 
 - Go to settings "⚙️" on the top left.
