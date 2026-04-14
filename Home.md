@@ -13,7 +13,7 @@
 <p>
 <a href="Setup-Guide">Setup Guide</a> • 
 <a href="Performance">Performance</a> • 
-<a href="Accounts">Accounts</a>
+<a href="Accounts">Accounts</a> •
 <a href="AI Models">AI Models</a>
 </p>
 
