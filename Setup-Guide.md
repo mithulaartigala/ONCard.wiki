@@ -1,6 +1,6 @@
-# Install ONCard
+### Install ONCard
 
-**You can refer to:**
+**You may refer to:**
 - [Installation](#installation)
 - [Setting up Your Account](#setup-your-account)
 - [Model Installation](#model-installation)
