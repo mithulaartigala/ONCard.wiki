@@ -64,4 +64,4 @@ _ONCards test your performance when you make a new account. You will know how ON
 _The Chart contains synthetic data by giving GPT5.4 math tools. Tested cards: RTX 3060, RTX 5070, RTX2060:_
 _The data is made considering that you run Ollama with default context lengths and the context lengths recommended by the app using windows 11 without any modifications or changes done by the user which may significantly affect performance._
 
-Please refer to the [Performance Page](performance) to view the detailed breakdown
+Please refer to the [Performance Page](performance) to view the benchmarks
