@@ -1,7 +1,3 @@
----
-
- 
-
 <div align="center">
 
 🔗 <a href="https://github.com/MightyXdash/ONCard">Main Repository</a><br>
