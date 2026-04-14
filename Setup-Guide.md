@@ -4,6 +4,7 @@
 - [Installation](#installation)
 - [Setting up Your Account](#setup-your-account)
 - [Model Installation](#model-installation)
+- [Performance Testing](#Performance-Testing)
 
 ### Installation
 _Guide on installing ONCard:_
