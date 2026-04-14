@@ -7,7 +7,7 @@
 - [Performance Testing](#Performance-Testing)
 
 ### Installation
-_Guide on installing ONCard:_
+_How can I install ONCard?:_
 1. Download the latest [ONCard](https://github.com/MightyXdash/ONCard/releases) release.
 2. Locate it in your local storage, and install the app.
 > **Note:** The app does not currently have a code license file.
@@ -17,12 +17,12 @@ _Guide on installing ONCard:_
 > ("More info" -> "Run anyways")
 ---
 ### Setup Your Account
-_Guide on setting up your first local account:_
+_How can I setup my first account?_
 - After opening the app for the first time, please do the following.
 - Enter your: Name, Profile Name, Age, Grade, Hobbies, Gender.
 > If you are not "Male" or "Female", please enter your gender in the correct format into the custom gender box:
 
-_example:_
+_Example:_
 ```bash
 Gay | they / them
 ```
@@ -31,7 +31,7 @@ Gay | they / them
 ---
 
 ### Model Installation
-_Guide on installing AI models:_
+_How can I install the AI models?_
 1. If you already have Ollama, continue to Step 2. Otherwise:
 
     - Press the **"Open Ollama website"** button  
@@ -45,7 +45,7 @@ _Guide on installing AI models:_
 ---
 
 ### Performance Testing
-_ONCards test your performance when you make a new account. You will know how ONCard will perform in your device:_
+_How will ONCard perform on my device?_
 
 1. Press on the "Test performance" button.
 > This will start testing your performance by loading 4 synthetic questions. Then ONCard will consider the time it took to generate the response, and how much tokens it could generate within that time.
