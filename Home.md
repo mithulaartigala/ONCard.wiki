@@ -6,4 +6,14 @@
 <p align="center"><i>This Wiki will have detailed data about the app. Browse within the pages to know more.</i></p>
 
 
-You may refer to:
+<div align="center">
+
+<p><strong>You may refer to:</strong></p>
+
+<p>
+<a href="Setup-Guide">Setup Guide</a> • 
+<a href="Performance">Performance</a> • 
+<a href="Accounts">Accounts</a>
+</p>
+
+</div>
