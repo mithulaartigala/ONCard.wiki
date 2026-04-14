@@ -1,4 +1,4 @@
-<h3 align="center">Welcome to ONCard Wiki!</h3>
+<h3 align="center">ONCard Wiki</h3>
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c5182217-985b-49d7-a514-53bbc718fa70" width="1080"/>
 </p>
