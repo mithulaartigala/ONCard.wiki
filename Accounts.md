@@ -1,7 +1,7 @@
 ### Learn How To Configure Accounts On ONCard
 
 **You may refer to:**
-- [New Account (First)](#new-account)
+- [New Account](#new-account)
 - [More accounts](#more-accounts)
 - [Moving Devices](#moving-devices)
 
