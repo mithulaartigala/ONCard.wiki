@@ -1,62 +1,21 @@
 # ONCard Performance Benchmarks
 
-# 📑 Table of Contents
+**You may refer:**
 
-- [Overview](#overview)
-- [Benchmark Scope & Methodology](#benchmark-scope--methodology)
-- [ONCard Hardware Performance Chart](#oncard-hardware-performance-chart)
-- [How to Read This Chart](#how-to-read-this-chart)
-
+- [About the Chart](#oncard-performance-note)
 - [Discrete GPU Master Chart](#discrete-gpu-master-chart)
-  - [S+ Flagship Tier](#s-flagship)
-  - [S Tier Enthusiast](#s-tier-enthusiast)
-  - [A+ Best Tier](#a-best-tier)
-  - [A Best Tier](#a-best-tier-1)
-  - [A- Lower Best / Upper Smooth](#a--lower-best--upper-smooth)
-  - [B+ Smooth](#b-smooth)
-  - [B Smooth / Normal Crossover](#b-smooth--normal-crossover)
-  - [C+ Normal](#c-normal)
-  - [C Normal](#c-normal-1)
-  - [D Entry / Borderline](#d-entry--borderline)
-  - [E Poor](#e-poor)
-  - [F Very Poor / Not Recommended](#f-very-poor--not-recommended)
-
 - [Integrated Graphics / APU Master Chart](#integrated-graphics--apu-master-chart)
-  - [S iGPU Halo](#s-igpu-halo)
-  - [A+ Premium iGPU](#a-premium-igpu)
-  - [A Strong iGPU](#a-strong-igpu)
-  - [B+ Upper Mid iGPU](#b-upper-mid-igpu)
-  - [B Mid iGPU](#b-mid-igpu)
-  - [C Lower Mid iGPU](#c-lower-mid-igpu)
-  - [D Weak Legacy iGPU](#d-weak-legacy-igpu)
-  - [E Very Weak / Not Recommended](#e-very-weak--not-recommended)
-
 - [Intel Integrated Graphics Coverage Notes](#intel-integrated-graphics-coverage-notes)
-  - [8th–14th Gen Core Series](#8th14th-gen-core-series)
-  - [Core Ultra Series](#core-ultra-series)
-
 - [AMD Integrated Graphics Coverage Notes](#amd-integrated-graphics-coverage-notes)
-  - [Ryzen 2000–5000 Era](#ryzen-20005000-era)
-  - [Ryzen 6000–8000 Era](#ryzen-60008000-era)
-  - [Ryzen AI Series](#ryzen-ai-series)
-  - [Ryzen AI Max / Halo](#ryzen-ai-max--halo)
-
 - [Practical Interpretation for ONCard](#practical-interpretation-for-oncard)
-  - [TPS Bands Explained](#tps-bands-explained)
-
 - [Important Notes](#important-notes)
-  - [VRAM vs Bandwidth](#vram-vs-bandwidth)
-  - [Laptop vs Desktop GPUs](#laptop-vs-desktop-gpus)
-  - [Memory Impact on iGPU](#memory-impact-on-igpu)
-  - [Driver Maturity Effects](#driver-maturity-effects)
-  - [Real-World ONCard Threshold](#real-world-oncard-threshold)
 
 **This chart will visualize your in-app experience considering your GPU.**
 _The Chart contains synthetic data by giving GPT5.4 math tools. Tested cards: RTX 3060, RTX 5070, RTX2060:_
 _The data is made considering that you run Ollama with default context lengths and the context lengths recommended by the app using windows 11 without any modifications or changes done by the user which may significantly affect performance._
 
 
-### ONCard Hardware Performance Chart
+### ONCard Performance Note
 
 > <strong>How to read this:</strong>  
 > - Desktop GPUs are the baseline.  
