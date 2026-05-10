@@ -95,6 +95,15 @@ Bulk-generate multiple-choice questions from your cards for quick practice sessi
 
 Each profile is separate with its own card library, study history, and settings. Profiles capture basic info like grade and hobbies so the AI can tailor its language and examples to you.
 
+### Wikipedia Search
+
+Students can search Wikipedia by typing `/wiki` in the search bar and typing the subject needed to search. 
+eg:
+`>> Photosynthesis`
+not:
+`>> What is Photosynthesis?`
+> This might work, but it tends to be unstable and might not be able to be searched.
+
 ## How It Works Under the Hood
 
 ONCard runs on Ollama, a local AI engine you install alongside the app. By default, it uses:
