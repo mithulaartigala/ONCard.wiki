@@ -15,7 +15,7 @@ _How can I setup my first account?_
 _How can I setup more accounts on top of my existing accounts?_
 
 - Go to settings "⚙️" on the top left.
-- Locate "Profile Account Actions" in General
+- Locate "Profile Account Actions" in Account
 - Press "New account"
 > If you already had an old ONCard account, you can press the button to the left of the "back" button in the startup wizard. ToolTip: "Add Profile"
 
