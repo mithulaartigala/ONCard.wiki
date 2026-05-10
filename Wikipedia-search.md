@@ -43,7 +43,7 @@ Wikipedia Search can be opened using either the `/wiki` command trigger or the `
 
 Users can activate Wikipedia Search directly from the ONCards search bar by typing `/wiki`.
 
-### 1. Open Wikipedia Search Mode
+**1. Open Wikipedia Search Mode**
 
 Type `/wiki` into the search bar to switch ONCards into **Wikipedia Search Mode**.
 
@@ -57,7 +57,7 @@ Type `/wiki` into the search bar to switch ONCards into **Wikipedia Search Mode*
 
 
 
-### 2. Enter a Research Query
+**2. Enter a Research Query**
 
 After Wikipedia Search Mode is active, enter the topic, keyword, or question you want to research.
 
@@ -71,7 +71,7 @@ After Wikipedia Search Mode is active, enter the topic, keyword, or question you
 
 
 
-### 3. Review Search Results
+**3. Review Search Results**
 
 ONCards displays matching Wikipedia results with useful visual and textual context. Depending on the selected model and configuration, results may include:
 
@@ -96,7 +96,7 @@ ONCards displays matching Wikipedia results with useful visual and textual conte
 
 Users can also open Wikipedia Search using the `Ctrl + Space` keyboard shortcut. This provides a faster way to access research without manually typing the `/wiki` command.
 
-### 1. Open the Quick Search Bar
+**1. Open the Quick Search Bar**
 
 Press `Ctrl + Space` to open the ONCards quick search interface.
 
@@ -108,7 +108,7 @@ This shortcut is useful when users want to quickly begin research while staying 
 
 
 
-### 2. Enter a Wikipedia Query
+**2. Enter a Wikipedia Query**
 
 Once the search bar is open, type the topic, keyword, or question you want to research.
 
@@ -128,7 +128,7 @@ Newton's laws of motion
 
 
 
-### 3. Continue Researching
+**3. Continue Researching**
 
 After results are displayed, users can continue exploring related Wikipedia information without leaving the research workflow. This allows ONCards to function as a lightweight study research environment for quick topic discovery, factual context, and AI-assisted learning.
 
