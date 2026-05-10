@@ -20,13 +20,42 @@ _How can I install ONCard?:_
 _How can I setup my first account?_
 - After opening the app for the first time, please do the following.
 - Enter your: Name, Profile Name, Age, Grade, Hobbies, Gender.
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/cf81ae2d-3cdb-43c5-bfca-d8f6192dc299"
+    alt="description_name_age_etc"
+    width="850"
+    style="max-width: 100%; height: auto;"
+  />
+</p>
+
 > If you are not "Male" or "Female", please enter your gender in the correct format into the custom gender box:
 
 _Example:_
 ```bash
 Gay | they / them
 ```
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/3c836242-ba6b-4117-9b96-443a5f159bd4"
+    alt="Wikipedia Search UI"
+    width="500"
+    style="max-width: 100%; height: auto;"
+  />
+</p>
+
 - Setup your time you would spend on one question with the slider given bellow.
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/2693aa40-20da-4d38-bc76-10fc5d3632ff"
+    alt="Wikipedia Search shortcut"
+    width="380"
+    style="max-width: 100%; height: auto;"
+  />
+</p>
 
 ---
 
