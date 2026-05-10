@@ -98,10 +98,10 @@ Each profile is separate with its own card library, study history, and settings.
 ## How It Works Under the Hood
 
 ONCard runs on Ollama, a local AI engine you install alongside the app. By default, it uses:
-- **Gemma3:4b** (Google) — for generating cards, grading, chat, and explanations.
+- **Gemma4:e2b** (Google) — for generating cards, grading, chat, and explanations.
 - **Nomic Embed Text v2 MoE** (Nomic AI) — for semantic search, topic clustering, and adaptive learning features.
 
-Optional larger models (Ministral 3B, 8B, 14B) can be installed for better reasoning quality or tool-calling features. There's also an optional cloud mode if your hardware can't handle local inference.
+Optional larger models (qwen3.5/other gemma4 models) can be installed for better reasoning quality or tool-calling features. There's also an optional cloud mode if your hardware can't handle local inference.
 
 All your data — cards, study history, profiles — is stored in local SQLite databases on your machine. Nothing leaves your device unless you explicitly enable cloud mode.
 
