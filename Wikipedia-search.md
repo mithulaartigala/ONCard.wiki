@@ -16,7 +16,7 @@ This feature is designed to support focused study sessions by reducing context s
 
 ## QN-Summarizer Integration
 
-ONCard supports **QN-Summarizer**, an **open-source summarization model** designed for fast, efficient, and factual text summarization.
+ONCard supports **QN-Summarizer**, an **open-source summarization model** designed for fast, efficient, and factual text summarization by ONCard.
 
 > **Note:** Users running **QN-Summarizer** can receive summaries up to **20× faster** while using only a fraction of the compute required by larger general-purpose models.
 
