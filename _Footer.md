@@ -6,9 +6,7 @@
 <p align="center">
   <a href="https://github.com/MightyXdash/ONCard">
     <img src="https://img.shields.io/badge/Main%20Repository-ONCard-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://github.com/MightyXdash/ONCard/issues">
-    <img src="https://img.shields.io/badge/Report-Issues-red?style=for-the-badge&logo=githubissues" />
+  
   </a>
   <a href="https://github.com/MightyXdash/ONCard/releases">
     <img src="https://img.shields.io/github/v/release/MightyXdash/ONCard?style=for-the-badge&label=Latest%20Release" />
