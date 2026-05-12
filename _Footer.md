@@ -1,4 +1,3 @@
----
 
 <p align="center">
   <strong>ONCard</strong> — Elevate your learning experience with offline AI.
@@ -24,7 +23,7 @@
 
 <p align="center">
   <sub>
-    Built with local-first AI, adaptive learning, and an unreasonable amount of care.
+    Built for local AI usage • Enhance your learning experience
     <br />
     Licensed under Apache 2.0.
   </sub>
