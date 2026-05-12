@@ -11,8 +11,12 @@
 - [Important Notes](#important-notes)
 
 **This chart will visualize your in-app experience considering your GPU.**
-_The Chart contains synthetic data by giving GPT5.4 math tools. Tested cards: RTX 3060, RTX 5070, RTX2060:_
-_The data is made considering that you run Ollama with default context lengths and the context lengths recommended by the app using windows 11 without any modifications or changes done by the user which may significantly affect performance._
+_The Chart contains synthetic data by giving GPT5.4 math tools. Tested cards: RTX 3060, RTX 5070:_
+_The data is made considering that you run Ollama with default context lengths and the context lengths recommended by the app using Windows 11 without any modifications or changes done by the user, which may significantly affect performance._
+
+credits to rizzwixk for benchmarking the RTX 3060:
+
+[![GitHub](https://img.shields.io/badge/GitHub-rizzwixk-181717?style=for-the-badge&logo=github)](https://github.com/rizzwixk)
 
 
 ### ONCard Performance Note
@@ -21,9 +25,7 @@ _The data is made considering that you run Ollama with default context lengths a
 > - Desktop GPUs are the baseline.  
 > - Laptop GPUs usually land <strong>0.5 to 1.5 tiers lower</strong> unless they are high-TGP models with strong cooling.  
 > - Integrated graphics depend heavily on <strong>dual-channel memory, RAM speed, power limits, cooling, and driver maturity</strong>.  
-> - These are <strong>practical ONCard estimates</strong>, tuned around real observations including:
->   - <strong>RTX 5070 = clearly Best Tier</strong>
->   - <strong>RTX 3060 12GB = lower-end Best Tier, sometimes dipping into Smooth</strong>
+> - The charts will give you a general idea of how your system will perform.
 
 ---
 
