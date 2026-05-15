@@ -17,6 +17,14 @@
 <a href="AI Models">AI Models</a>
 </p>
 
+<p><strong>Technical pages:</strong></p>
+
+<p>
+<a href="How-FTC-Works">How FTC Works</a> |
+<a href="How-Cards-Work">How Cards Work</a> |
+<a href="How-MCQ-Marking-Works">How MCQ Marking Works</a>
+</p>
+
 </div>
 
 # What Is ONCard?

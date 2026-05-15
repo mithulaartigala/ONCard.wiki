@@ -3,3 +3,6 @@
 [[Accounts]]
 [[AI Models]]
 [[Wikipedia search]]
+[[How FTC Works]]
+[[How Cards Work]]
+[[How MCQ Marking Works]]
